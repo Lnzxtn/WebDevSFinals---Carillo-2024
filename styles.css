@@ -1,0 +1,440 @@
+body {
+    font-family: Acumin Pro, "Acumin";
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #24201f;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+header {
+    background-color: #231f20;
+    color: #f5f5f5;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header img {
+    width: 120px; /* Adjust the size as needed */
+    height: auto;
+    margin-right: 10px;
+    margin-left: 50px;
+}
+
+nav {
+    display: flex;
+}
+
+nav a {
+    color: #f5f5f5;
+    text-decoration: none;
+    margin: 0 15px;
+    
+}
+nav a:hover {
+    color: #fee018;
+    transform: scale(1.1);
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: #fff;
+    margin-left: 20px;
+    height: auto;
+    border-radius: 0.5rem;
+    border: 2px solid #000;
+}
+
+.container p {
+    margin-left: 10px;
+    font-size: 25px;
+    color: #000;
+    text-align: justify;
+    
+    
+}
+
+.description {
+    width: 45%;
+    font-size: 25px;
+    margin-left: 10px;
+    text-align: left;
+   
+}
+
+.description p {
+    margin-bottom: 10px;
+    text-align: justify;
+}
+
+.Join, .Learn {
+    padding: 10px 20px;
+    margin-right: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.Join {
+
+
+    background-color: #fee018;
+    color: #231f20;
+    border-radius: 0.5rem;
+    border: 2px solid #000;
+    margin-top: 30px ;
+    margin-left: 50px;
+    font-size: 15px;
+}
+
+.Learn {
+    background-color: #000;
+    color: #fff;
+    border: 2px solid #fee018;
+    border-radius: 0.5rem;
+    margin-top: 30px ;
+    font-size: 15px;
+    
+    
+}
+.Join:hover {
+    background-color: #000;
+    color: #fee018;
+}
+
+.Learn:hover {
+    background-color: #fee018;
+    color: #000;
+}
+
+.carousel {
+    width: 50%; /* Adjust width as needed */
+    height: 400px; /* Set the height for the carousel */
+    overflow: hidden;
+    position: relative;
+    border-radius: 0.6rem;
+    border: 2px solid #000;
+    background-color: #000;
+}
+
+/* Flex to hold carousel images in a row */
+.carousel-images {
+    display: flex;
+    width: 500%; /* 5 images total, including duplicated first slide */
+    height: 100%;
+    animation: scroll 18s linear infinite;
+    
+}
+
+/* Adjust images size */
+.carousel-images img {
+    width: 20%; /* Each image takes up 20% of the track when using 5 slides */
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    flex-shrink: 0;
+}
+
+/* Animation for scrolling */
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+    25% {
+        transform: translateX(-20%); /* Move one image */
+    }
+    50% {
+        transform: translateX(-40%); /* Move two images */
+    }
+    75% {
+        transform: translateX(-60%); /* Move three images */
+    }
+    100% {
+        transform: translateX(-80%); /* Reach duplicated first slide, then loop */
+    }
+}
+
+.details-section {
+    display: flex;
+    justify-content: space-around;
+    padding: 50px 0;
+    background-color: #eee;
+    background-image: url('image/Gold\'s\ Gym5.jpg');
+    background-size: cover;
+    object-fit: cover;
+    font-size: larger;
+    
+}
+
+.details-section div {
+    flex: 1;
+    text-align: justify;
+    padding: 20px;
+    margin: 10px;
+    background-color: #fee018;
+    border-radius: 0.5rem;
+    border: 2px solid #000;
+    
+}
+.details-section div:hover {
+    background-color: #000;
+    color: #fee018;
+    border: 2px solid #fee018;;
+}
+
+h1 {
+    margin-left: 80px;
+    color: #f5f5f5;
+    font-size: 50px;
+    
+
+}
+
+h3 {
+    text-align: left;
+    color: #000;
+    font-size: 40px;
+    text-transform: uppercase;
+    
+}
+
+
+footer {
+    background-color: #231f20;
+    color: #fff;
+    text-align: center;
+    padding: 40px 10px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  footer img {
+    width: 120px;
+    height: auto;
+    margin-bottom: 20px;
+  }
+  
+  footer h4 {
+    margin: 15px 0 30px 0;
+    font-size: 1.8rem;
+    color: #fee018;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 2px;
+  }
+  
+  footer p {
+    margin: 8px 0;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+  
+  /* Tablet Responsive Styles */
+  @media (max-width: 1024px) {
+    header {
+        justify-content: center;
+        gap: 10px 18px;
+        flex-wrap: wrap;
+    }
+
+    header img {
+        width: 100px;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        margin: 6px 10px;
+        font-size: 14px;
+    }
+
+    .container {
+        flex-direction: column;
+        gap: 18px;
+        margin: 12px;
+        padding: 16px;
+    }
+
+    .description {
+        width: 100%;
+        margin-left: 0;
+        margin-bottom: 0;
+        order: 2;
+    }
+
+    .description p {
+        font-size: 20px;
+        margin-left: 0;
+    }
+
+    .carousel {
+        width: 100%;
+        height: 320px;
+        margin-top: 0;
+        order: 1;
+    }
+
+    h1 {
+        margin-left: 0;
+        text-align: center;
+        font-size: 38px;
+    }
+
+    h3 {
+        font-size: 32px;
+        text-align: center;
+    }
+
+    .details-section {
+        flex-direction: column;
+        padding: 30px 10px;
+    }
+
+    .details-section div {
+        margin: 10px 20px;
+    }
+
+    .Join, .Learn {
+        margin-left: 0;
+        margin-top: 12px;
+        font-size: 14px;
+    }
+}
+
+/* Mobile Responsive Styles */
+@media (max-width: 767px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+        padding: 12px 10px;
+        gap: 8px;
+    }
+
+    header img {
+        width: 78px;
+        margin: 0;
+    }
+
+    nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 6px 10px;
+        width: 100%;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 13px;
+        padding: 6px 8px;
+        line-height: 1.2;
+        white-space: nowrap;
+    }
+
+    .container {
+        flex-direction: column;
+        gap: 14px;
+        margin: 10px;
+        padding: 15px;
+    }
+
+    .container p {
+        font-size: 16px;
+        margin-left: 0;
+    }
+
+    .description {
+        width: 100%;
+        font-size: 16px;
+        margin-left: 0;
+        order: 2;
+    }
+
+    .description p {
+        font-size: 16px;
+    }
+
+    h3 {
+        font-size: 24px;
+        text-align: center;
+    }
+
+    .Join, .Learn {
+        display: block;
+        width: 100%;
+        margin: 12px 0 0 0;
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+
+    .carousel {
+        width: 100%;
+        height: 220px;
+        margin-top: 0;
+        order: 1;
+    }
+
+    h1 {
+        margin-left: 20px;
+        margin-right: 20px;
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .details-section {
+        flex-direction: column;
+        padding: 20px 10px;
+        font-size: medium;
+    }
+
+    .details-section div {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    .details-section h2 {
+        font-size: 20px;
+    }
+
+    .details-section p {
+        font-size: 14px;
+    }
+
+    footer {
+        padding: 30px 15px;
+    }
+
+    footer img {
+        width: 80px;
+    }
+
+    footer h4 {
+        font-size: 1.3rem;
+    }
+
+    footer p {
+        font-size: 0.9rem;
+    }
+
+    .footer-contact p {
+        font-size: 0.85rem;
+    }
+}
+  
+
